@@ -23,7 +23,7 @@ en développement chez AXA et plusieurs formations techniques.
 
 ## Compétences techniques
 
-- HTML · CSS · JavaScript · PHP · Python
+- HTML · CSS · JavaScript · Python
 - Git / GitHub
 - Bases Java (découvert chez AXA)
 - Notion · Airtable
