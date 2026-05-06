@@ -6,7 +6,7 @@ en développement chez AXA et plusieurs formations techniques.
 ## Expérience & Projets
 
 - Écriture de tests unitaires sur un projet Spring Boot — AXA (6 mois)
-- Travail en équipe avec des développeurs seniors
+- Collaboration avec les développeurs de l'équipe pour débloquer des problèmes techniques
 - Hackathon 2022 : réalisation d'un site en équipe sous contrainte de temps
 - ChatBot Quiz de culture générale — Python
 - Blog Mario Bros avec animations — JS/HTML/CSS (GitHub Pages)
